@@ -179,8 +179,8 @@
 					<td class="sum">{getRowSum(rowIndex)}</td>
 					{#each row as cell, columnIndex (columnIndex)}
 						{#if cell === null}
-							<td
-								><input
+							<td>
+								<input
 									type="number"
 									data-row={rowIndex}
 									data-column={columnIndex}
@@ -188,8 +188,8 @@
 									class="gridInput"
 									max={maxNumber + 1}
 									onchange={validateGridInput}
-								/></td
-							>
+								/>
+							</td>
 						{:else}
 							<td>{cell}</td>
 						{/if}
