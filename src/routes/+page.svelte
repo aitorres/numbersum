@@ -163,7 +163,7 @@
 		</p>
 		<p>{localization['explanationSumShown']}</p>
 		<p>{localization['explanationFillIn']}</p>
-		<button on:click={changeLanguage}>{localization['changeLanguage']}</button>
+		<button onclick={changeLanguage}>{localization['changeLanguage']}</button>
 	</div>
 
 	<table class="grid">
@@ -187,7 +187,7 @@
 									min="1"
 									class="gridInput"
 									max={maxNumber + 1}
-									on:change={validateGridInput}
+									onchange={validateGridInput}
 								/></td
 							>
 						{:else}
@@ -202,7 +202,7 @@
 	{#if isGameComplete()}
 		<p>{localization['congratulationsCompleted']}</p>
 	{/if}
-	<button on:click={() => location.reload()}>{localization['restartGame']}</button>
+	<button onclick={() => location.reload()}>{localization['restartGame']}</button>
 
 	<footer>
 		{localization['footerMadeWith']} <span class="heart">♥</span>
